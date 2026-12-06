@@ -8,135 +8,77 @@ import java.util.Vector;
 
 public class C002_ListInterface {
 
-//	List Interface
-//
-//	List stores data in insertion order.
-//	List allows duplicate values.
-//	List allows multiple null values.
-//	List supports indexing.
-//
-// Common Implementations:
-//	1. ArrayList
-//	2. LinkedList
-//	3. Vector
-//	4. Stack
-//
-// Most commonly used:
-//	ArrayList
-//	LinkedList
+//	List(Interface) - extends Collection(Interface)
+//	1) Stores elements in ordered format.
+//	2) Supports index-based access.
+//	3) Allows duplicate elements.
+//	4) 'ArrayList', 'LinkedList', & 'Vector' these Classes implements 'List' Interface
+//	5) 'Stack' Class extends Vector Class and follows LIFO (Last In First Out).
 
 	public static void main(String[] args) {
 
-		System.out.println("========== ArrayList ==========\n");
-
+//		1) ArrayList
 		List<String> arrayList = new ArrayList<>();
-
-//		add()
+//		Adding elements to an arrayList
 		arrayList.add("Java");
 		arrayList.add("Selenium");
 		arrayList.add("TestNG");
 		arrayList.add("Java");
 		arrayList.add(null);
-
 		System.out.println("ArrayList: " + arrayList);
 
-//		size()
-		System.out.println("Size: " + arrayList.size());
+		System.out.println("Size: " + arrayList.size()); // get the size of an arrayList
+		System.out.println("Contains: " + arrayList.contains("Java")); // check arrayList contains element
+		System.out.println("Is Empty ? " + arrayList.isEmpty()); // check is arrayList empty or not
 
-//		get(index)
-		System.out.println("Element at Index 1: "
-				+ arrayList.get(1));
+		System.out.println("Element at Index 1: " + arrayList.get(1)); // get the element of specific index
+		arrayList.set(1, "Playwright"); // update the element of specific index
+		System.out.println("After updating: " + arrayList);
 
-//		set(index,value)
-		arrayList.set(1, "Playwright");
-
-		System.out.println("After set(): "
-				+ arrayList);
-
-//		remove(index)
-		arrayList.remove(2);
-
-		System.out.println("After remove(): "
-				+ arrayList);
-
-//		contains()
-		System.out.println("Contains Java ? "
-				+ arrayList.contains("Java"));
-
-//		isEmpty()
-		System.out.println("Is Empty ? "
-				+ arrayList.isEmpty());
+		arrayList.remove(2); // remove the specific index from an arrayList
+		System.out.println("After removing: " + arrayList);
 
 		System.out.println();
 
-//		-----------------------------------------------------
+//		------------------------------------------------------------------------------------------------
 
-		System.out.println("========== LinkedList ==========\n");
-
-		LinkedList<String> linkedList =
-				new LinkedList<>();
-
+//		2) LinkedList
+		LinkedList<String> linkedList = new LinkedList<>();
 		linkedList.add("Chrome");
 		linkedList.add("Edge");
 		linkedList.add("Firefox");
-
 		System.out.println(linkedList);
 
-//		addFirst()
-		linkedList.addFirst("Safari");
-
-//		addLast()
-		linkedList.addLast("Opera");
-
-		System.out.println("After addFirst/addLast(): "
-				+ linkedList);
-
-//		getFirst()
-		System.out.println("First Element: "
-				+ linkedList.getFirst());
-
-//		getLast()
-		System.out.println("Last Element: "
-				+ linkedList.getLast());
+		linkedList.addFirst("Safari"); // Adding the element as first in the linkedList
+		linkedList.addLast("Opera"); // Adding the element as last in the linkedList
+		System.out.println("After addFirst/addLast: " + linkedList);
+		System.out.println("First Element: " + linkedList.getFirst()); // getting first element from the linkedList
+		System.out.println("Last Element: " + linkedList.getLast()); // getting first element from the linkedList
 
 		System.out.println();
 
-//		-----------------------------------------------------
+//		------------------------------------------------------------------------------------------------
 
-		System.out.println("========== Vector ==========\n");
-
+//		3) Vector
 		Vector<String> vector = new Vector<>();
-
 		vector.add("A");
 		vector.add("B");
 		vector.add("C");
-
 		System.out.println(vector);
-
 		System.out.println();
 
-//		-----------------------------------------------------
+//		------------------------------------------------------------------------------------------------
 
-		System.out.println("========== Stack ==========\n");
-
+//		4) Stack
 		Stack<String> stack = new Stack<>();
-
-//		push()
 		stack.push("Java");
 		stack.push("Selenium");
 		stack.push("API");
-
+		stack.push("CSharp");
 		System.out.println(stack);
 
-//		peek()
-		System.out.println("Top Element: "
-				+ stack.peek());
-
-//		pop()
-		System.out.println("Removed Element: "
-				+ stack.pop());
-
-		System.out.println("After pop(): "
-				+ stack);
+		System.out.println("Top Element: " + stack.peek()); // returns top element
+		System.out.println("Removed Element: " + stack.pop()); // returns and removes top element
+		System.out.println("After pop(): " + stack);
 	}
 }

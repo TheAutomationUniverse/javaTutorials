@@ -54,27 +54,32 @@ public class C001_CollectionsOverview {
 //			2) Supports index-based access.
 //			3) Allows duplicate elements.
 //			4) 'ArrayList', 'LinkedList', & 'Vector' these Classes implements 'List' Interface
-//			5) 'Stack' Class extends 'Vector' Class.
+//			5) 'Stack' Class extends Vector Class and follows LIFO (Last In First Out).
 
 //		D) Set(Interface) - extends Collection(Interface)
 //			1) Doesn't support index-based access.
 //			2) Doesn't allow duplicate elements.
 //			3) Ordering depends on the implementation.
-//	    		HashSet       -> No guaranteed iteration order.
-//	    		LinkedHashSet -> Maintains insertion order.
-//	    		TreeSet       -> Maintains sorted order.
 //			4) 'HashSet' Class implements 'Set' Interface
 //			5) 'LinkedHashSet' Class extends 'HashSet' Class and implements 'Set' Interface
 //			6) 'SortedSet' Interface extends 'Set' Interface
 //			7) 'TreeSet' Class implements 'NavigableSet' Interface which extends 'SortedSet' Interface
+//			Q) Difference Between HashSet, LinkedHashSet and TreeSet?
+//				Feature			HashSet			LinkedHashSet		TreeSet
+//				Duplicates		Not Allowed		Not Allowed			Not Allowed
+//				Null Values		One Allowed		One Allowed			Not Allowed
+//				Order			No Order		Insertion Order		Sorted Order
+//				Performance		Fastest			Slightly Slower		Slowest
 
 //		E) Queue(Interface) - extends Collection(Interface)
 //			1) Queue is used to hold elements before processing.
-//			2) Many Queue implementations follow FIFO ordering.
+//			2) Queue generally follows FIFO (First In First Out) ordering.
 //			3) Queue implementations may allow duplicate elements.
-//			4) 'PriorityQueue' Class implements 'Queue' Interface.
-//			5) PriorityQueue processes elements according to priority, not insertion order.
-//			6) 'ArrayDeque' & 'LinkedList' these Classes implements 'Deque' Interface which extends 'Queue' Interface.
+//			4) Most Queue implementations do not allow null values.
+//			5) 'PriorityQueue' Class implements 'Queue' Interface.
+//			6) PriorityQueue processes elements according to priority, not insertion order.
+//			7) 'ArrayDeque' & 'LinkedList' these Classes implements 'Deque' Interface which extends 'Queue' Interface.
+//			8) Deque - Double Ended Queue - Elements can be added and removed from both ends.
 
 //		F) Map(Interface) - part of Collections Framework but does not extend Collection Interface.
 //			1) Stores elements in <Key, Value> format.
@@ -82,6 +87,14 @@ public class C001_CollectionsOverview {
 //			3) 'HashMap' & 'Hashtable' these Classes implements 'Map' Interface.
 //			4) 'LinkedHashMap' Class extends 'HashMap' Class and implements 'Map' Interface.
 //			5) 'TreeMap' Class implements 'NavigableMap' Interface which extends 'SortedMap' Interface which extends 'Map' Interface.
+//			6) If the same key is inserted again, the old value is replaced with the new value.
+
+//			Feature				HashMap				LinkedHashMap		Hashtable			TreeMap
+//			Order				No Order			Insertion Order		No Order			Sorted Order
+//			Duplicate Key		Not Allowed			Not Allowed			Not Allowed			Not Allowed
+//			Duplicate Value		Multiple Allowed	Multiple Allowed	Multiple Allowed	Multiple Allowed
+//			Null Key			One Allowed			One Allowed			Not Allowed			Not Allowed
+//			Null Value			Multiple Allowed	Multiple Allowed	Not Allowed			Multiple Allowed
 
 //		------------------------------------------------------------------------------------------------
 
