@@ -16,7 +16,6 @@ public class C003_SetInterface {
 //	6) 'SortedSet' Interface extends 'Set' Interface
 //	7) 'TreeSet' Class implements 'NavigableSet' Interface which extends 'SortedSet' Interface
 
-//	Q) Difference Between HashSet, LinkedHashSet and TreeSet?
 //	Feature			HashSet			LinkedHashSet		TreeSet
 //	Duplicates		Not Allowed		Not Allowed			Not Allowed
 //	Null Values		One Allowed		One Allowed			Not Allowed

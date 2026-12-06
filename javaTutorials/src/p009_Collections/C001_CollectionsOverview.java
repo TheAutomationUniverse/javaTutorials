@@ -56,6 +56,19 @@ public class C001_CollectionsOverview {
 //			4) 'ArrayList', 'LinkedList', & 'Vector' these Classes implements 'List' Interface
 //			5) 'Stack' Class extends Vector Class and follows LIFO (Last In First Out).
 
+//			Doubly Linked List
+//			Each Element has two links that are previous and next. 
+//			Previous link points towards previous element & Next link points towards next element
+
+//				Feature			ArrayList		LinkedList
+//				Implements		List			List + Deque
+//				Nature			Dynamic Array	Doubly Linked List
+//				Duplicate		Allowed			Allowed
+//				Null			Allowed			Allowed
+//				Random Access	Yes				No
+//				Retrieval		Fast			Slow
+//				Insert/Delete	Slow			Fast
+
 //		D) Set(Interface) - extends Collection(Interface)
 //			1) Doesn't support index-based access.
 //			2) Doesn't allow duplicate elements.
@@ -64,7 +77,7 @@ public class C001_CollectionsOverview {
 //			5) 'LinkedHashSet' Class extends 'HashSet' Class and implements 'Set' Interface
 //			6) 'SortedSet' Interface extends 'Set' Interface
 //			7) 'TreeSet' Class implements 'NavigableSet' Interface which extends 'SortedSet' Interface
-//			Q) Difference Between HashSet, LinkedHashSet and TreeSet?
+
 //				Feature			HashSet			LinkedHashSet		TreeSet
 //				Duplicates		Not Allowed		Not Allowed			Not Allowed
 //				Null Values		One Allowed		One Allowed			Not Allowed
@@ -89,12 +102,12 @@ public class C001_CollectionsOverview {
 //			5) 'TreeMap' Class implements 'NavigableMap' Interface which extends 'SortedMap' Interface which extends 'Map' Interface.
 //			6) If the same key is inserted again, the old value is replaced with the new value.
 
-//			Feature				HashMap				LinkedHashMap		Hashtable			TreeMap
-//			Order				No Order			Insertion Order		No Order			Sorted Order
-//			Duplicate Key		Not Allowed			Not Allowed			Not Allowed			Not Allowed
-//			Duplicate Value		Multiple Allowed	Multiple Allowed	Multiple Allowed	Multiple Allowed
-//			Null Key			One Allowed			One Allowed			Not Allowed			Not Allowed
-//			Null Value			Multiple Allowed	Multiple Allowed	Not Allowed			Multiple Allowed
+//				Feature				HashMap				LinkedHashMap		Hashtable			TreeMap
+//				Order				No Order			Insertion Order		No Order			Sorted Order
+//				Duplicate Key		Not Allowed			Not Allowed			Not Allowed			Not Allowed
+//				Duplicate Value		Multiple Allowed	Multiple Allowed	Multiple Allowed	Multiple Allowed
+//				Null Key			One Allowed			One Allowed			Not Allowed			Not Allowed
+//				Null Value			Multiple Allowed	Multiple Allowed	Not Allowed			Multiple Allowed
 
 //		------------------------------------------------------------------------------------------------
 

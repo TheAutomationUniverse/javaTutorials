@@ -15,6 +15,19 @@ public class C002_ListInterface {
 //	4) 'ArrayList', 'LinkedList', & 'Vector' these Classes implements 'List' Interface
 //	5) 'Stack' Class extends Vector Class and follows LIFO (Last In First Out).
 
+//	Doubly Linked List
+//	Each Element has two links that are previous and next. 
+//	Previous link points towards previous element & Next link points towards next element
+
+//	Feature			ArrayList		LinkedList
+//	Implements		List			List + Deque
+//	Nature			Dynamic Array	Doubly Linked List
+//	Duplicate		Allowed			Allowed
+//	Null			Allowed			Allowed
+//	Random Access	Yes				No
+//	Retrieval		Fast			Slow
+//	Insert/Delete	Slow			Fast
+
 	public static void main(String[] args) {
 
 //		1) ArrayList
