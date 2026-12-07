@@ -87,6 +87,12 @@ public class C004_StringConcept {
 		System.out.println(string9); // Java Selenium
 //		Output will be "Java Selenium".
 //		concat() creates a new String object and its reference is assigned back to string9.
+
+//		Example 5
+		String string10 = new String("Java");
+		String string11 = string10.intern(); // intern() - returns reference from SCP.
+		String string12 = "Java";
+		System.out.println(string11 == string12); // true
 	}
 }
 
@@ -128,3 +134,8 @@ public class C004_StringConcept {
 // StringBuffer & StringBuilder both are mutable.
 // StringBuffer is thread safe but, slower than StringBuilder.
 // StringBuilder is not thread safe but, faster than StringBuffer.
+
+//Feature          String     StringBuffer     StringBuilder
+//Mutable          No         Yes              Yes
+//Thread Safe      Yes        Yes              No
+//Performance      Slow       Slower           Faster
