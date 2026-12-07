@@ -37,6 +37,11 @@ public class C001_CollectionsOverview {
 
 //		------------------------------------------------------------------------------------------------
 
+//		Collections - is a utility class that provides static methods to operate on collections.
+//		Methods: sort(), reverse(), shuffle(), max(), min(), frequency()
+
+//		------------------------------------------------------------------------------------------------
+
 //		Collections Framework Hierarchy
 //		A) Iterable(Interface)
 //			1) Iterable is the root interface of the Collection hierarchy.
@@ -112,16 +117,41 @@ public class C001_CollectionsOverview {
 //		------------------------------------------------------------------------------------------------
 
 //		Q) Difference between Iterator & ListIterator ?
-//		A) Iterator
-//			1) It is used to traverse elements of an Iterable object.
+//		A) Iterator(Interface)
+//			1) It is used to traverse all Collection elements.
 //			2) Traverses only in forward direction.
 //			3) Doesn't provide index-based access.
 //			4) Methods: hasNext() next() remove()
-//		B) ListIterator
+//		B) ListIterator(Interface) - extends Iterator
 //			1) It is used to traverse List only.
 //			2) Traverse in both forward & backward direction.
-//			3) Provide index-based access.
+//			3) Provide index information using nextIndex() and previousIndex().
 //			4) Methods: hasNext() next() remove() hasPrevious() previous() nextIndex() previousIndex() add() set()
+
+//		Q) Difference between hasNext() & next()
+//			1) hasNext() - Checks whether the next element exists.
+//			2) next() - Returns the next element.
+
+//		------------------------------------------------------------------------------------------------
+
+//		Q) Difference Between For Loop and For-Each Loop ?
+//		A) For Loop
+//			1) Support index-based access.
+//			2) Supports Forward/Backward Traversal.
+//		B) For-Each Loop
+//			1) Doesn't support index-based access.
+//			2) Support Forward Traversal Only.
+
+//		------------------------------------------------------------------------------------------------
+
+//		Generics - allow us to specify the type of data that a class, interface, or method can work with.
+//		1) Provides type safety.
+//		2) Provides compile-time checking.
+//		3) Eliminates explicit type casting.
+
+//		Diamond Operator - <>
+
+//		Generic Method - A method that works with different data types using type parameters.
 
 //		------------------------------------------------------------------------------------------------
 
