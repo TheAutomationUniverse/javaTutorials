@@ -23,6 +23,9 @@ public class C001_StringPrograms {
 //		c) By using StringBuffer
 		reversedString = new StringBuffer(string1).reverse().toString();
 		System.out.println("Reversed String: " + reversedString);
+//		d) By using Recursion - Recursion means a method calls itself repeatedly until a stopping condition is reached.
+		reversedString = reverseString(string1);
+		System.out.println("Reversed String: " + reversedString);
 		System.out.println();
 
 //      ------------------------------------------------------------------------------------------------
@@ -30,8 +33,33 @@ public class C001_StringPrograms {
 //		2) Palindrome String - A String that reads the same forward and backward.
 		String string2 = "Madam";
 		String normalized = string2.toLowerCase();
+//		a) By using StringBuilder
 		String reversed = new StringBuilder(normalized).reverse().toString();
 		if (normalized.equals(reversed)) {
+			System.out.println(string2 + " is Palindrome");
+		} else {
+			System.out.println(string2 + " is Not Palindrome");
+		}
+//		b) By using Two Pointers
+		int left = 0;
+		int right = normalized.length() - 1;
+		boolean isPalindrome = true;
+		while (left < right) {
+			if (normalized.charAt(left) != normalized.charAt(right)) {
+				isPalindrome = false;
+				break;
+			}
+			left++;
+			right--;
+		}
+		if (isPalindrome) {
+			System.out.println(string2 + " is Palindrome");
+		} else {
+			System.out.println(string2 + " is Not Palindrome");
+		}
+//		c) By using Recursion
+		isPalindrome = checkPalindrome(normalized, 0, normalized.length() - 1);
+		if (isPalindrome) {
 			System.out.println(string2 + " is Palindrome");
 		} else {
 			System.out.println(string2 + " is Not Palindrome");
@@ -147,5 +175,26 @@ public class C001_StringPrograms {
 		} else {
 			System.out.println("Strings are Not Anagrams");
 		}
+	}
+
+	public static String reverseString(String str) {
+		System.out.println("Calling: " + str);
+		if (str.length() <= 1) {
+			System.out.println("Base Condition: " + str);
+			return str;
+		}
+		String result = reverseString(str.substring(1)) + str.charAt(0);
+		System.out.println("Returning: " + result);
+		return result;
+	}
+
+	public static boolean checkPalindrome(String str, int left, int right) {
+		if (left >= right) {
+			return true;
+		}
+		if (str.charAt(left) != str.charAt(right)) {
+			return false;
+		}
+		return checkPalindrome(str, left + 1, right - 1);
 	}
 }
